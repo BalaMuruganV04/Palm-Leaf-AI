@@ -1,0 +1,16 @@
+[project]
+name = "ai-database"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "google-genai>=3.8.0",
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "pyodbc>=5.5.0",
+    "python-dotenv>=1.2.4",
+    "sqlglot>=30,<31",
+    "uvicorn>=0.56.0",
+]

@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Anek Latin", "Segoe UI", system-ui, sans-serif;
+  --color-paper: #fbfcf8;
+  --color-mist: #eef2e6;
+  --color-line: #dce3d0;
+  --color-frond: #a8c66c;
+  --color-leaf: #1f5c43;
+  --color-deep: #12372a;
+  --color-ink: #17211c;
+  --color-muted: #5f6f64;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  button,
+  select {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-leaf);
+    outline-offset: 2px;
+  }
+}
